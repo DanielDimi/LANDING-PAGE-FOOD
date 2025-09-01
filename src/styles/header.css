@@ -1,0 +1,76 @@
+header {
+    width: 100%;
+    padding: 28px 8%;
+    position: sticky;
+    top: 0;
+    background-color: var(--color-primary-1);
+    z-index: 55  ;
+}
+
+#navbar {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#nav_logo {
+    font-size: 24px;
+    color: var(--color-primary-6);
+}
+
+#nav_list {
+    display: flex;
+    list-style: none;
+    gap: 48px;
+}
+
+.nav-item a {
+    text-decoration: none;
+    color: #1d1d1dad;
+    font-weight: 600;
+}
+
+.nav-item.active a {
+    color: var(--color-neutral-1);
+    border-bottom: 3px solid var(--color-primary-4);
+}
+
+/* Esconde o botão hambúrguer no desktop */
+#mobile_btn {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: var(--color-neutral-1);
+}
+
+/* Esconde o menu mobile por padrão */
+#mobile_menu {
+  display: none;
+  flex-direction: column;
+  gap: 20px;
+  background: var(--color-primary-2);
+  padding: 20px;
+}
+
+#cardapio {
+  padding-top: -100px;   /* espaço extra antes da seção */
+  margin-top: 100px;   /* puxa a seção de volta */
+}
+
+
+/* Regras para telas pequenas */
+@media screen and (max-width: 700px) {
+  #nav_list,
+  #navbar .btn-default {
+    display: none; /* esconde links e botão principal */
+  }
+
+  #mobile_btn {
+    display: block; /* mostra os 3 tracinhos */
+    
+  }
+  
+}

@@ -1,0 +1,15 @@
+footer {
+    width: 100%;
+    background-color: var(--color-primary-2);
+    height: 200px;
+}
+
+footer .social-media-buttons {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+footer #footer_items {
+    padding: 50px;
+}
